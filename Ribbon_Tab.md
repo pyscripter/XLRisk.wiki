@@ -1,3 +1,3 @@
 # THe XLRisk Ribbon Tab
 
-![The XLRisk Ribbon Tab](images/XLRisk_Ribbon.jpg)
+![The XLRisk Ribbon Tab](Images/XLRisk_Ribbon.jpg)
