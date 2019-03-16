@@ -31,4 +31,4 @@ Specify the simulation outputs by selecting the cells containing the model resul
 
 Press the Run button in the XLRisk Ribbon tab to run the simulation.  While simulation is running, you can observe the progress in the Status Bar.  You can also interrupt and terminate the simulation by pressing the stop button on the XLRisk Ribbon tab. After the simulation is completed, a new "Risk Results 1" sheet will be created that contains the results of the simulation.
 
-The simulation results are discussed [separately](SimResults).
+The simulation results are discussed [separately](SimResults.md).
