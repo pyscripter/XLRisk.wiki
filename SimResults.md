@@ -1,6 +1,6 @@
 # XLRisk simulation results
 
-The XLRisk simulation results are discussed here in the context of the [worked example](WorkedExample.md).  The simulation results sheet named "Risk Results 1" contains the following:
+The XLRisk simulation results are discussed here in the context of the [worked example](WorkedExample).  The simulation results sheet named "Risk Results 1" contains the following:
 
 ### 1. Sampled values of input cells
 

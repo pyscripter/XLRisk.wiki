@@ -3,7 +3,7 @@
 2. Open Excel and select File, Options, Addins and at the bottom of the dialog box press the "Go..." button to Manage Excel addins
 3. In the Add-ins dialog box press the "Browse" button and select the downloaded addin.
 4. When asked whether to save the addin in the default location respond yes.
-5. Once XLRisk has been installed and loaded you should be able to see a [new tab](Ribbon_Tab.md) in the Excel Ribbon called "XLRisk".
+5. Once XLRisk has been installed and loaded you should be able to see a [new tab](Ribbon_Tab) in the Excel Ribbon called "XLRisk".
 
 ## Loading and unloading the XLRisk addin
 
