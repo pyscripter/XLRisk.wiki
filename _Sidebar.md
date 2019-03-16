@@ -1,3 +1,7 @@
-* Introduction
-* Download and Install
-* Usage
+* [Download and Install](Installation.md)
+* [The XLRisk Ribbon tab](Ribbon_Tab.md)
+* [The XLRisk Options dialog](OptionsDialog.md)
+* [Usage Instructions](Usage.md)
+* [Risk/distribution functions](RiskFunctions.md)
+* [Worked Example](WorkedExample.md)
+* [Simulation Results](SimResults.md)
