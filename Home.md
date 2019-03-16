@@ -7,10 +7,10 @@ The help of [ESMT](https://www.esmt.org/) students in improving this addin is gr
 
 
 ## Wiki Contents
-1. [Download and Install](Installation)
-2. [The XLRisk Ribbon tab](Ribbon_Tab)
-3. [The XLRisk Options dialog](OptionsDialog)
-4. [Usage Instructions](Usage)
-5. [Risk/distribution functions](RiskFunctions)
-6. [Worked Example](WorkedExample)
-7. [Simulation Results](SimResults)
+* [Download and Install](Installation)
+* [The XLRisk Ribbon tab](Ribbon_Tab)
+* [The XLRisk Options dialog](OptionsDialog)
+* [Usage Instructions](Usage)
+* [Risk/distribution functions](RiskFunctions)
+* [Worked Example](WorkedExample)
+* [Simulation Results](SimResults)
