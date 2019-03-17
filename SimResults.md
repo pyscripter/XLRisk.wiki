@@ -28,7 +28,7 @@ In addition the percentiles of the distributions of the output cells are display
 
 ### 5. Percent Rank
 
-PERCENTRANK is an Excel function that calculates the proportion of the values of a specified range tha lie below a given range.  Below the percentiles you can perform such a calculation for the output distributions.  For example you may want to know the proportion of the iterations that resulted in negative NPV.  If you click on the first cell with a thick outside border (Output cell) you can select the NPV cell Sheet1!$F$13 from the drop down list.  Then, in the second cell with thick borders (Value) type 0. In the result you will see a value close to 15.7% which an  estimate of the probability of negative NPV.
+PERCENTRANK is an Excel function that calculates the proportion of the values of a specified range tha lie below a given range.  Below the percentiles you can perform such a calculation for the output distributions.  For example you may want to know the proportion of the iterations that resulted in negative NPV.  If you click on the first cell with a thick outside border (Output cell) you can select the NPV cell Sheet1!$F$13 from the drop down list.  Then, in the second cell with thick borders (Value) type 0. In the result you will see a value close to 15.7% which is an estimate of the probability of negative NPV.
 
 ![Result percentiles](Images/Results-PercentRank.jpg)
 
