@@ -8,7 +8,7 @@ You should first [install and load](Installation) the XLRisk addin and build an 
 2. Use the [Options Dialog](OptionsDialog) using the "Setup" button of the [XLRisk Ribbon tab](Ribbon_Tab) to initialize XLRisk on the active workbook.
 3. Set the number of iterations either in the Options Dialog or using the iterations combo box on the XLRisk Ribbon tab.
 4. Specify the simulation outputs by selecting the cells containing the model results and pressing the "Add Output" button of the XLRisk Ribbon tab.
-5. Press the Run button in the XLRisk Ribbon tab to run the simulation.  While simulation is running, you can observe the progress in the Status Bar.  You can also interrupt and terminate the simulation by pressing the stop button on the XLRisk Ribbon tab.
+5. Press the Run button in the XLRisk Ribbon tab to run the simulation.  While the simulation is running, you can observe the progress in the Status Bar.  You can also interrupt and terminate the simulation by pressing the stop button on the XLRisk Ribbon tab.
 
 After the simulation is completed, a new "Risk Results" sheet will be created that contains the results of the simulation.
 
