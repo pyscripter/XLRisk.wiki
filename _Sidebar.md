@@ -5,3 +5,4 @@
 * [Risk/distribution functions](RiskFunctions)
 * [Worked Example](WorkedExample)
 * [Simulation Results](SimResults)
+* [Correlated Inputs Example](CorrelatedInputsExample)
