@@ -2,7 +2,7 @@
 
 To describe the uncertainty in your model you can use the distribution functions provided by XLRisk (also referred to as risk functions).  The list of these functions is currently short, but it will be expanded in the near future.
 
-Depeanding on the "Show samples" [setting](Ribbon_Tab) these functions, when entered into the spreadsheet, they will return (shhow), either a sample of the distribution or its mean value. You can enter these functions using the Excel "Insert function" dialog box.
+Depending on the "Show samples" [setting](Ribbon_Tab) these functions, when entered into the spreadsheet, they will return (display), either a sample of the distribution or its mean value. You can enter these functions using the Excel "Insert function" dialog box.
 
 ## List of distribution functions
 
