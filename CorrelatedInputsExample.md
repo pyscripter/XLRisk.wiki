@@ -1,6 +1,6 @@
 # Example with correlated inputs
 
-The [Correl Example.xlsx](Correl%20Example.xlsx) demonstrates how you correlate risk imputs using *RiskCorrmat* function.  As you can see in the screenshot below, the model contains three sets of calculations.  In all three cases the result
+The [Correl Example.xlsx](Correl%20Example.xlsx) demonstrates how you correlate risk inputs using *RiskCorrmat* function.  As you can see in the screenshot below, the model contains three sets of calculations.  In all three cases the result
 is the sum of the same *RiskNormal* and *RiskUniform* distributions.
 
 ![The Correl Example model](Images/Correl-Model.jpg)
