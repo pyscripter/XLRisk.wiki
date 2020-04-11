@@ -6,11 +6,11 @@
 
 ![The Nova cashflow model](Images/Nova_Model.jpg)
 
-The model calculates the NPV and IRR of this new prodcut development based on certain assumptions.
+The model calculates the NPV and IRR of this new product development based on certain assumptions.
 
 ## Step 1: Introducing uncertainty
 
-Coming-up with probability distributions to specify the uncertainty of model parameters, is the most difficult step in performing Monte-Carlo simulation.  This is just an example so we will keep things simple. We will use the RiskUniform [distribution function](RiskFunctions) to describe the uncertainty about "Market Share Increase" and the RiskTriang function to describe the uncertainty about Market Growth.
+Coming-up with probability distributions to specify the uncertainty of model parameters, is the most difficult step in performing Monte-Carlo simulation.  This is just an example, so we will keep things simple. We will use the RiskUniform [distribution function](RiskFunctions) to describe the uncertainty about "Market Share Increase" and the RiskTriang function to describe the uncertainty about Market Growth.
 
 In cell B17 enter the formula: 
 >`=RiskUniform(-0.2%,0.8%)`
@@ -18,7 +18,7 @@ In cell B17 enter the formula:
 and in cell B18 the formula:
 > `=RiskTriang(0.9,1.02,1.08)`
 
-Initially the cells with the distribution formulas show the mean of their distributions. Press the "Show Samples" buttton in the [XLRisk Ribbon tab](Ribbon_Tab) to show samples of the distributions instead.  Then a press F9 (Calculate) a few times and observe the values in the distribution cells as well as the model resutls changing.  This helps you visualize what happens during the simulation.
+Initially the cells with the distribution formulas show the mean of their distributions. Press the "Show Samples" buttton in the [XLRisk Ribbon tab](Ribbon_Tab) to show samples of the distributions instead.  Then a press F9 (Calculate) a few times and observe the values in the distribution cells as well as the model results changing.  This helps you visualize what happens during the simulation.
 
 ## Step 2: Specify the number of iterations
 
