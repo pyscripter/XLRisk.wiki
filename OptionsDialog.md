@@ -11,3 +11,5 @@
 5. "Display Random Samples from distributions" checkbox: When it is checked, [risk functions](RiskFunctions) in the speadsheet show random samples of the respective distributions. When it is unchecked, risk functions show the mean of the distribution.
 
 After using the XLRisk Options dialog and pressing OK, if not already present, a new sheet will be created in the Active Workbook called "XLRisk".  This sheet contains various XLRisk settings and the simulation inputs and outputs.  You noramally do not need to change this sheet, except if you want to clear the specified output ranges.
+
+Clicking the Help button shows this page in your default browser.
