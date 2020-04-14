@@ -10,4 +10,5 @@
 4. The Iterations combo box:  Allows you to specifay the number of iterations either from the drop-down list or by typing a number.
 5. The Run button: Runs the simulation with the specified settings.  To run a simulation you need to have at least one risk function in your spreadsheet and define at least one output.
 6. The Stop button: This is enabled during the simulation and allows you to interrupt a simulation.
-7. The About button: Shows a dialog box with information about XLRisk.
+7. The Help button loads the XLRisk Wiki page in your default browser.
+8. The About button: Shows a dialog box with information about XLRisk.
