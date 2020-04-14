@@ -1,4 +1,4 @@
-# THe XLRisk Options Dialog
+# The XLRisk Options Dialog
 
 ![The XLRisk Ribbon Tab](Images/XLRisk_Options.jpg)
 
