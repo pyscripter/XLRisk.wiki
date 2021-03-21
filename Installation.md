@@ -20,7 +20,7 @@ Download the [XLRisk Excel addin](https://github.com/pyscripter/XLRisk/raw/maste
 
 - Mac Users
 	
-	After downloading the XLRisk (One file named XLRisk.xlam):
+	After downloading the XLRisk (One file named "XLRisk.xlam"):
 	1. Open Excel.
 	2. From the Excel menu do Tools, Excel addins.  
 	3. Press "Browse" and select the downloaded file.
