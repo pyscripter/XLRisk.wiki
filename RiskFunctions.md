@@ -19,7 +19,7 @@ of values.  Each of the values has equal chance of being sampled.
 * **RiskErlang**(alpha, beta): Generates samples from an Erlang distribution, with the given integer shape (alpha) and scale (beta) parameters.
 * **RiskExponential**(mean): Generates samples from an Exponential distribution, with the given mean.
 * **RiskGamma**(alpha, beta): Generates samples from a Gamma distribution, with the given given shape (alpha) and scale (beta) parameters.
-* **RiskLogNormal**(meand, stdev): Generates samples from a log-normal distribution, with the given meand and standard deviation. 
+* **RiskLogNorm**(meand, stdev): Generates samples from a log-normal distribution, with the given meand and standard deviation. 
 *  **RiskNormal**(mean, stdev):  Generates samples from a normal distribution, with the given mean and standard deviation.
 * **RiskPert**(min, most likely, max): Generates samples from a PERT distribution, with the given minimum most-likely and maximum value.  The PERT distribution is a special case of the Beta distribution and can be used as a smoother version of the Triangular distribution.
 * **RiskTriang**(min, most likely, max): Generates samples from a triangular distribution, with the given minimum most-likely and maximum value.
